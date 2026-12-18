@@ -4,7 +4,9 @@ I'm a software engineer from Bangladesh. Most of my open-source work is finding 
 
 I work mainly in Go, Rust, TypeScript, Python, and Ruby, usually on CLI tools and developer libraries.
 
-## sshwhy
+## Projects
+
+### sshwhy
 
 [sshwhy](https://github.com/minilan677-netizen/sshwhy) explains why an SSH connection failed. It runs the OpenSSH client already on your machine, then turns the debug log into a diagnosis and a next step: which keys were offered and rejected, whether permissions are wrong, whether the server closed the door after too many tries, or whether the host key changed.
 
@@ -14,6 +16,17 @@ sshwhy git@github.com
 ```
 
 Prebuilt binaries for Linux, macOS, and Windows are on the [releases page](https://github.com/minilan677-netizen/sshwhy/releases).
+
+### tlswhy
+
+[tlswhy](https://github.com/minilan677-netizen/tlswhy) explains why a TLS/HTTPS connection or certificate failed. It checks DNS, TCP, and the TLS handshake step by step, and when verification fails it reads the certificate the server sent and names the cause and a next step: an expired certificate and when it expired, a hostname that is not on the certificate, a self-signed certificate, a missing intermediate, or a port that does not speak TLS. It uses only the Go standard library.
+
+```
+go install github.com/minilan677-netizen/tlswhy@latest
+tlswhy example.com
+```
+
+Prebuilt binaries for Linux, macOS, and Windows are on the [releases page](https://github.com/minilan677-netizen/tlswhy/releases).
 
 ## Merged contributions
 
